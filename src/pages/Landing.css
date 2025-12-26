@@ -1,0 +1,118 @@
+/* GLOBAL */
+.landing-wrapper {
+  background: #f4f7fb;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero-title {
+  color: #0a3d91;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.hero-text {
+  max-width: 600px;
+  margin: 15px auto;
+  font-size: 14px;
+  color: #555;
+}
+
+/* HERO BUTTONS */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.landing-btn {
+  width: 120px;
+  height: 40px;
+  font-size: 12px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* BUTTON COLORS */
+.primary {
+  background: #0a3d91;
+  color: #fff;
+}
+
+.primary:hover {
+  background: #062f6e;
+}
+
+.outline {
+  border: 1px solid #0a3d91;
+  color: #0a3d91;
+}
+
+.outline:hover {
+  background: #0a3d91;
+  color: white;
+}
+
+/* SECTIONS */
+.section {
+  padding: 40px 20px;
+}
+
+.section.light {
+  background: #eef2f8;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.grid.small {
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+
+.card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.step {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* FOOTER */
+.footer {
+  background: #0a3d91;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 12px;
+}
